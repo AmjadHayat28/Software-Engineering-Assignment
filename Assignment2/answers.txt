@@ -1,0 +1,63 @@
+====================================================
+  SMARTPARK — REFLECTION ANSWERS
+  Name   : Amjad Hayat
+  Roll No : 23CSE-28
+  Course : Software Engineering | Assignment 2
+====================================================
+
+Q1. Purpose of Modeling
+----------------------------------------------------
+Sommerville (p.119) argues that the value of a system model
+lies in abstraction — deliberately leaving out low-level
+implementation detail so that the model communicates
+structural or behavioral intent clearly. In my sequence
+diagram I left out internal processing logic such as how
+the Reservation System validates the date/time format, how
+the database manages concurrent requests, or how the Email
+Service actually connects to an SMTP server. These details
+are irrelevant at the interaction-modeling stage; including
+them would clutter the diagram and obscure the key message
+sequence that the diagram is designed to communicate.
+
+Q2. Sequence Diagram — Ordering of Messages
+----------------------------------------------------
+The order of messages in a sequence diagram reveals temporal
+dependencies that a flat bullet-point list cannot: it makes
+explicit that the Reservation System must receive the
+availability result (Message 4) before it can write the
+record (Message 5), and that the confirmation email can only
+be sent after the record is persisted (Message 6 → 7). A
+bullet list describes the same steps but treats them as
+equally-weighted items with no inherent ordering constraint,
+making it impossible to identify which steps are sequential
+and which could theoretically run in parallel. The sequence
+diagram also shows which component is responsible for
+initiating each interaction, information that a list loses
+entirely.
+
+Q3. State Diagram — Guard Condition
+----------------------------------------------------
+The transition "Confirmed → Cancelled" triggered by
+'userCancels [atLeast1HourBeforeSlot]' includes a guard
+condition. In plain English, this guard means: this
+transition may only fire — i.e., the cancellation is only
+allowed — if the user requests it with at least one hour to
+spare before the reserved time slot begins. The guard is
+necessary because cancellations made too close to the
+reserved time may still incur a penalty or may be rejected
+entirely by the system; without the guard, the state machine
+would incorrectly allow cancellation at any point after
+confirmation, which does not reflect the real business rule.
+
+Q4. Sequence vs State Diagram — Different Perspectives
+----------------------------------------------------
+The sequence diagram emphasises the time-ordered
+collaboration between multiple system components (who sends
+what message to whom and in what sequence), while the state
+machine diagram emphasises the internal lifecycle of a single
+object (a Parking Reservation) — showing all the conditions
+it can be in and the events that drive it from one condition
+to another, regardless of which external component triggers
+those events.
+
+====================================================

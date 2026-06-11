@@ -1,0 +1,70 @@
+====================================================
+  CAMPUSEATS — INDIVIDUAL REFLECTION ANSWERS
+  Name   : Amjad Hayat
+  Reg No : 23CSE-28
+  Role   : Product Owner
+  Course : Software Engineering | Assignment 1
+====================================================
+
+Q1. Agile vs Waterfall
+----------------------------------------------------
+According to Sommerville §3.1, agile methods were created
+in response to the frustration caused by the heavy overhead
+of plan-driven (waterfall) development, which was originally
+designed for large, long-lived systems but was poorly suited
+to the fast-changing requirements typical of small-to-medium
+business software. A specific limitation agile addresses is
+the inability of waterfall to accommodate requirement changes
+mid-project: once the requirements phase is complete, any
+change triggers expensive rework of documentation, design,
+and code, whereas agile embraces change at any sprint boundary
+by re-prioritising the backlog before the next iteration begins.
+
+Q2. The Sprint Backlog
+----------------------------------------------------
+The Product Backlog is the master, prioritised list of ALL
+features and requirements the client wants in the product
+(owned by the Product Owner), while the Sprint Backlog is a
+smaller, time-boxed subset of those items that the team commits
+to completing in the current sprint only. This separation matters
+because it gives the development team a focused, stable scope
+to work against for two weeks without constant interruption
+from new requirements, while still allowing the Product Backlog
+to evolve freely between sprints as the client refines their vision.
+
+Q3. User Stories
+----------------------------------------------------
+A good user story is concise, written from the perspective of
+a specific user type, expresses a clear benefit (the "so that"
+clause), and is small enough to be completed within a single sprint.
+I think US-04 ("As a cafeteria staff member, I want to see all
+incoming student orders in real time and mark each order as ready...")
+is particularly well-written because it identifies a non-student
+user type (staff), captures a real operational need (visibility
+into orders), and the benefit ("reduce errors during busy periods")
+is concrete and measurable, not vague.
+
+Q4. Scrum Ceremonies — Daily Standup
+----------------------------------------------------
+The Daily Standup is a short, time-boxed meeting (maximum 15 minutes)
+held each working day where every team member answers three questions:
+what they completed yesterday, what they will work on today, and what
+blockers are preventing their progress. It is limited to 15 minutes
+because it is a synchronisation tool, not a problem-solving session —
+any issue that requires deeper discussion is "parked" and handled
+separately so that developers waste no more time than necessary in
+meetings, keeping the focus on delivering working software each sprint.
+
+Q5. Story Points — Challenges
+----------------------------------------------------
+The main challenge we encountered was that team members had very
+different mental models of "effort": one person estimated US-04
+(staff order dashboard) as 3 points because they were only thinking
+about the UI, while another estimated 8 points because they included
+the real-time backend work. We resolved this by using Planning Poker
+— each person revealed their estimate simultaneously, then the
+highest and lowest estimator explained their reasoning, which helped
+the whole team align on what tasks the story actually involved before
+agreeing on 5 points as the consensus.
+
+====================================================

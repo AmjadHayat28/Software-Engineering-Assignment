@@ -1,0 +1,85 @@
+====================================================
+  CAMPUSEATS — SPRINT 1 PLAN
+  Software Engineering (CSE) | Assignment 1
+====================================================
+
+SPRINT DURATION  : 2 weeks
+TEAM CAPACITY    : 3 developers × 6 pts each = 18 story points total
+SPRINT GOAL      :
+  "By the end of this sprint, students will be able to
+   browse the cafeteria menu, select a pickup time slot,
+   and place a pre-order — giving the university's
+   cafeterias their first fully functional ordering flow."
+
+----------------------------------------------------
+SELECTED USER STORIES FOR SPRINT 1
+----------------------------------------------------
+
+| ID    | User Story Title             | Priority | Points |
+|-------|------------------------------|----------|--------|
+| US-01 | View Today's Menu            | High     | 3      |
+| US-02 | Select Pickup Time Slot      | High     | 2      |
+| US-04 | View Incoming Orders (Staff) | High     | 5      |
+| US-08 | Update Daily Menu (Admin)    | High     | 5      |
+| US-07 | View Order History           | Medium   | 2      |
+
+SPRINT 1 TOTAL STORY POINTS: 17 / 18  ✓ (within capacity)
+
+Stories NOT in Sprint 1 (remaining in Product Backlog):
+  US-03 | Pay for Order (8 pts) — deferred; payment integration
+          requires external gateway setup (too risky for Sprint 1)
+  US-05 | Order-Ready Notification (3 pts) — depends on US-04
+          being complete; scheduled for Sprint 2
+  US-06 | Rate Meal (2 pts) — low priority; Sprint 2 or later
+
+----------------------------------------------------
+TASK BREAKDOWN — SPRINT 1
+----------------------------------------------------
+
+US-01 | View Today's Menu (3 pts)
+  Task 1.1 — Design and build the menu listing UI page
+             (cafeteria selector, food cards with name/price/image)
+  Task 1.2 — Create backend API endpoint to fetch today's menu
+             items per cafeteria from the database
+  Task 1.3 — Integrate frontend menu page with backend API
+             and handle loading/empty states
+
+US-02 | Select Pickup Time Slot (2 pts)
+  Task 2.1 — Build time-slot selector UI component
+             (dropdown/button group for 12:00, 12:30, 1:00, etc.)
+  Task 2.2 — Store selected time slot in order session state
+             and validate that the slot is still available
+
+US-04 | View Incoming Orders — Staff (5 pts)
+  Task 4.1 — Design staff dashboard UI showing list of
+             all incoming orders with student name, items, time slot
+  Task 4.2 — Create backend API endpoint to retrieve all
+             active orders for a cafeteria in real time
+  Task 4.3 — Implement "Mark as Ready" button with API call
+             to update order status in the database
+  Task 4.4 — Add real-time polling (every 30 seconds) so
+             new orders appear without manual page refresh
+
+US-08 | Update Daily Menu — Admin (5 pts)
+  Task 8.1 — Build admin menu management UI (add/edit/delete
+             food items, set availability for today)
+  Task 8.2 — Create backend CRUD API endpoints for menu
+             items (POST, PUT, DELETE /api/menu)
+  Task 8.3 — Add input validation and confirmation dialogs
+             before deleting menu items
+
+US-07 | View Order History (2 pts)
+  Task 7.1 — Design order history page showing past orders
+             (date, items, status, total cost) for the logged-in student
+  Task 7.2 — Create backend API endpoint to fetch all
+             past orders filtered by student user ID
+
+----------------------------------------------------
+SPRINT 1 SUMMARY
+----------------------------------------------------
+Stories selected : 5
+Total story points: 17 / 18 (under capacity — good buffer)
+Sprint 1 focuses on: core browse-and-order flow + staff
+and admin operations that support the student experience.
+
+====================================================

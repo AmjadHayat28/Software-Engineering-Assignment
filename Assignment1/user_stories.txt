@@ -1,0 +1,99 @@
+====================================================
+  CAMPUSEATS — PRODUCT BACKLOG: USER STORIES
+  Software Engineering (CSE) | Assignment 1
+====================================================
+
+All user stories follow the format:
+  "As a [user], I want [feature], so that [benefit]."
+
+Story points use Fibonacci scale: 1, 2, 3, 5, 8
+Priority: High / Medium / Low
+
+----------------------------------------------------
+US-01 | View Today's Menu
+----------------------------------------------------
+As a student, I want to browse the food items available
+today at each university cafeteria, so that I can decide
+what I want to order before arriving at the cafeteria.
+
+Priority    : High
+Story Points: 3
+
+----------------------------------------------------
+US-02 | Select Pickup Time Slot
+----------------------------------------------------
+As a student, I want to choose a specific pickup time
+slot (e.g., 12:00, 12:30, 1:00) when placing my order,
+so that I can plan my day and avoid waiting in a queue.
+
+Priority    : High
+Story Points: 2
+
+----------------------------------------------------
+US-03 | Pay for Order Through the App
+----------------------------------------------------
+As a student, I want to pay for my food order directly
+through the CampusEats app, so that I can complete my
+purchase quickly without needing cash or a separate
+payment terminal at the cafeteria.
+
+Priority    : High
+Story Points: 8
+
+----------------------------------------------------
+US-04 | View Incoming Orders (Staff)
+----------------------------------------------------
+As a cafeteria staff member, I want to see all incoming
+student orders in real time and mark each order as ready
+when it is prepared, so that I can manage order fulfillment
+efficiently and reduce errors during busy periods.
+
+Priority    : High
+Story Points: 5
+
+----------------------------------------------------
+US-05 | Receive Order-Ready Notification
+----------------------------------------------------
+As a student, I want to receive a push notification on
+my device when my order is ready for pickup, so that I
+do not have to wait at the cafeteria counter and can
+time my arrival accurately.
+
+Priority    : High
+Story Points: 3
+
+----------------------------------------------------
+US-06 | Rate Meal After Pickup
+----------------------------------------------------
+As a student, I want to submit a rating and optional
+feedback for my meal after collecting it, so that the
+cafeteria can improve food quality based on honest
+student reviews.
+
+Priority    : Low
+Story Points: 2
+
+----------------------------------------------------
+US-07 | View Order History
+----------------------------------------------------
+As a student, I want to view a history of all my past
+CampusEats orders, so that I can reorder favourite
+meals quickly or track my spending over time.
+
+Priority    : Medium
+Story Points: 2
+
+----------------------------------------------------
+US-08 | Update Daily Menu (Admin)
+----------------------------------------------------
+As an admin staff member, I want to update the daily
+menu for each cafeteria through the app, so that
+students always see accurate, up-to-date food options
+and out-of-stock items are not displayed.
+
+Priority    : High
+Story Points: 5
+
+====================================================
+  TOTAL STORY POINTS (all 8 stories): 30
+====================================================

@@ -1,0 +1,36 @@
+====================================================
+  CAMPUSEATS — SCRUM ROLE ASSIGNMENTS
+  Software Engineering (CSE) | Assignment 1
+====================================================
+
+GROUP MEMBERS & ROLES
+----------------------
+
+1. Amjad Hayat (23CSE-28) — Product Owner
+   Responsibility: Responsible for maintaining and prioritizing the CampusEats
+   Product Backlog, ensuring the team always works on the highest-value features
+   first (menu browsing, ordering, notifications) and acting as the bridge between
+   the client (student entrepreneurship initiative) and the development team.
+
+2. Ihsan Ghani (23CSE-10)— Scrum Master
+   Responsibility: Facilitates all Scrum ceremonies (Sprint Planning, Daily Standups,
+   Sprint Review, Retrospective) for the CampusEats project, removes any blockers
+   the developers face (e.g., unclear requirements, tooling issues), and ensures the
+   team follows Scrum practices without acting as a manager.
+
+3. Mehtab (23CSE-30) — Developer
+   Responsibility: Implements assigned user story tasks each sprint — including
+   frontend UI (menu pages, order forms), backend APIs, and notifications — and
+   participates in estimating story points and breaking user stories into sub-tasks
+   during Sprint Planning.
+
+4. Zia u din (23CSE-08) — Developer
+   Responsibility: Implements assigned user story tasks each sprint — including
+   frontend UI (menu pages, order forms), backend APIs, and notifications — and
+   participates in estimating story points and breaking user stories into sub-tasks
+   during Sprint Planning.
+
+====================================================
+  Note: Role assignments are based on Sommerville
+  Software Engineering, 9th Ed., Chapter 3 §3.4
+====================================================
